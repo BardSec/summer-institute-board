@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# Session tracking (gitignored per global conventions)
+sessions.md
+wins.md
+futureplans.md
